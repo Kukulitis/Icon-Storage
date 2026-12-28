@@ -27,3 +27,9 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+## three.js and meshoptimizer
+
+3D drawing uses three.js (Copyright 2010-2026 three.js authors, https://threejs.org) and the
+meshoptimizer decoder (Copyright 2016-2026 Arseny Kapoulkine, https://github.com/zeux/meshoptimizer).
+Both are provided under the MIT License, with the same terms as printed in this file.
