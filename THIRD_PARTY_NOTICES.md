@@ -33,3 +33,9 @@ SOFTWARE.
 3D drawing uses three.js (Copyright 2010-2026 three.js authors, https://threejs.org) and the
 meshoptimizer decoder (Copyright 2016-2026 Arseny Kapoulkine, https://github.com/zeux/meshoptimizer).
 Both are provided under the MIT License, with the same terms as printed in this file.
+
+## Liberation Sans
+
+The outlines of changeable numbers come from Liberation Sans Bold (Digitized data copyright (c) 2010 Google
+Corporation, Copyright (c) 2012 Red Hat, Inc.), licensed under the SIL Open Font License, Version 1.1:
+https://openfontlicense.org
